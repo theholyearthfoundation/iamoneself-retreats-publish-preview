@@ -1,10 +1,10 @@
 {
   "lane": "rehearsal",
   "branch": "preview",
-  "commit": "74185b46c989bc6c61b3f803b3f7afb853827287",
-  "shortCommit": "74185b4",
-  "message": ":lock: security(tripwire): scanner copy refreshed (v5) (#19)",
+  "commit": "0787525c6eae3cae2b4c7300e00c581b0e9558d5",
+  "shortCommit": "0787525",
+  "message": "Bump the minor-and-patch group across 1 directory with 8 updates (#22)",
   "author": "Christopher Stephen Wilson",
-  "committedAt": "2026-11-27T01:11:30-05:00",
-  "builtAt": "2026-11-27T06:12:41.732Z"
+  "committedAt": "2026-11-29T17:25:18-05:00",
+  "builtAt": "2026-11-29T22:26:32.933Z"
 }
