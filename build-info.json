@@ -1,10 +1,10 @@
 {
   "lane": "rehearsal",
   "branch": "preview",
-  "commit": "e0ebfe74cd532337f4bfc879b8f04b351d8a6a78",
-  "shortCommit": "e0ebfe7",
-  "message": ":wrench: config(next): agentUpgrade off, so the build never hands an upgrade to an AI agent (#24)",
+  "commit": "dc883ddf7ea51aeab09e13d36eebc7ff409835f9",
+  "shortCommit": "dc883dd",
+  "message": "The cookie, the answer honoured, the arrival once more, and Welcome in the foot (#28)",
   "author": "Christopher Stephen Wilson",
-  "committedAt": "2026-11-30T22:19:18-05:00",
-  "builtAt": "2026-12-01T03:20:54.560Z"
+  "committedAt": "2026-12-15T08:33:10-05:00",
+  "builtAt": "2026-12-15T13:34:44.173Z"
 }
