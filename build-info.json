@@ -1,10 +1,10 @@
 {
   "lane": "rehearsal",
   "branch": "preview",
-  "commit": "268874db63782f44b162bb04f59b20150e997fc3",
-  "shortCommit": "268874d",
-  "message": "The Plants and Miracles mandala on its page (#30)",
+  "commit": "22f08f11b708b3705284252e3f5030be68e26cfa",
+  "shortCommit": "22f08f1",
+  "message": "Up and down in the cookie's card (#31)",
   "author": "Christopher Stephen Wilson",
-  "committedAt": "2026-12-17T14:42:39-05:00",
-  "builtAt": "2026-12-17T19:43:43.931Z"
+  "committedAt": "2026-12-24T22:26:10-05:00",
+  "builtAt": "2026-12-25T03:27:38.184Z"
 }
